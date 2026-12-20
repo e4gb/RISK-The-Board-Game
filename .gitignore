@@ -1,0 +1,28 @@
+# Local files that are not part of the project
+irrelevant/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Python and Jupyter caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Trained networks, saved games and logs
+*.pt
+*.pth
+*.ckpt
+*.pkl
+*.npz
+*.log
+
+# Secrets, editors and the system
+.env
+.vscode/
+.idea/
+.DS_Store
